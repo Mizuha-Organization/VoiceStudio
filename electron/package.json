@@ -78,7 +78,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.1",
     "builder-util": "26.15.3",
-    "electron": "^44.3.0",
+    "electron": "^44.12.2",
     "electron-builder": "^26.15.3",
     "electron-vite": "6.0.0-beta.1",
     "jsdom": "^30.0.1",

@@ -20,6 +20,7 @@ the frozen-backend fallback mirror it for their toolchains.
 
 ### Fixed
 
+- Security: refreshed locked dependencies within their existing ranges — Electron 44.12.2, pypdf, mcp, aiohttp, urllib3, certifi, pyjwt, nltk, brotli and the Rust tokio/rustls/quinn crates — to pick up published fixes
 - Keep macOS dictation keyboard operations on the main thread to prevent paste-delivery crashes (#2123)
 - Prevent reference voice cloning from silently downloading a second speech recognizer (#2116)
 - Load installed IndexTTS checkpoints when the upstream config names missing training-cluster paths, without rewriting user files (#2097) — thanks @martinezpl!
